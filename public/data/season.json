@@ -1,8 +1,8 @@
 {
   "meta": {
     "season": "2026",
-    "generatedAt": "2026-12-02T00:41:50.415Z",
-    "lastRoundIncluded": 22,
+    "generatedAt": "2026-12-07T17:51:25.431Z",
+    "lastRoundIncluded": 23,
     "defaultMode": "f1_5",
     "removedDriverId": "antonelli",
     "topTeams": [
@@ -12,7 +12,7 @@
       "mercedes"
     ],
     "totalRounds": 23,
-    "completedRounds": 22
+    "completedRounds": 23
   },
   "calendar": [
     {
@@ -496,18 +496,18 @@
     "f1_5": [
       {
         "driverId": "lawson",
-        "whatIfPoints": 433,
+        "whatIfPoints": 443,
         "realPoints": 87,
-        "pointsGained": 346,
+        "pointsGained": 356,
         "whatIfPosition": 1,
         "realPosition": 9,
         "positionsGained": 8
       },
       {
         "driverId": "gasly",
-        "whatIfPoints": 320,
-        "realPoints": 53,
-        "pointsGained": 267,
+        "whatIfPoints": 345,
+        "realPoints": 55,
+        "pointsGained": 290,
         "whatIfPosition": 2,
         "realPosition": 10,
         "positionsGained": 8
@@ -523,36 +523,36 @@
       },
       {
         "driverId": "colapinto",
-        "whatIfPoints": 253,
+        "whatIfPoints": 268,
         "realPoints": 39,
-        "pointsGained": 214,
+        "pointsGained": 229,
         "whatIfPosition": 4,
         "realPosition": 11,
         "positionsGained": 7
+      },
+      {
+        "driverId": "hulkenberg",
+        "whatIfPoints": 230,
+        "realPoints": 14,
+        "pointsGained": 216,
+        "whatIfPosition": 5,
+        "realPosition": 14,
+        "positionsGained": 9
       },
       {
         "driverId": "bortoleto",
         "whatIfPoints": 222,
         "realPoints": 11,
         "pointsGained": 211,
-        "whatIfPosition": 5,
-        "realPosition": 15,
-        "positionsGained": 10
-      },
-      {
-        "driverId": "hulkenberg",
-        "whatIfPoints": 218,
-        "realPoints": 14,
-        "pointsGained": 204,
         "whatIfPosition": 6,
-        "realPosition": 14,
-        "positionsGained": 8
+        "realPosition": 15,
+        "positionsGained": 9
       },
       {
         "driverId": "bearman",
-        "whatIfPoints": 180,
-        "realPoints": 23,
-        "pointsGained": 157,
+        "whatIfPoints": 198,
+        "realPoints": 24,
+        "pointsGained": 174,
         "whatIfPosition": 7,
         "realPosition": 13,
         "positionsGained": 6
@@ -568,27 +568,27 @@
       },
       {
         "driverId": "sainz",
-        "whatIfPoints": 133,
+        "whatIfPoints": 141,
         "realPoints": 11,
-        "pointsGained": 122,
-        "whatIfPosition": 9,
+        "pointsGained": 130,
+        "whatIfPosition": 8,
         "realPosition": 15,
-        "positionsGained": 6
+        "positionsGained": 7
       },
       {
         "driverId": "alonso",
-        "whatIfPoints": 78,
+        "whatIfPoints": 82,
         "realPoints": 7,
-        "pointsGained": 71,
+        "pointsGained": 75,
         "whatIfPosition": 10,
         "realPosition": 17,
         "positionsGained": 7
       },
       {
         "driverId": "albon",
-        "whatIfPoints": 65,
+        "whatIfPoints": 67,
         "realPoints": 5,
-        "pointsGained": 60,
+        "pointsGained": 62,
         "whatIfPosition": 11,
         "realPosition": 19,
         "positionsGained": 8
@@ -604,9 +604,9 @@
       },
       {
         "driverId": "stroll",
-        "whatIfPoints": 29,
+        "whatIfPoints": 30,
         "realPoints": 0,
-        "pointsGained": 29,
+        "pointsGained": 30,
         "whatIfPosition": 13,
         "realPosition": 20,
         "positionsGained": 7
@@ -616,70 +616,70 @@
         "whatIfPoints": 29,
         "realPoints": 1,
         "pointsGained": 28,
-        "whatIfPosition": 13,
+        "whatIfPosition": 14,
         "realPosition": 20,
-        "positionsGained": 7
+        "positionsGained": 6
+      },
+      {
+        "driverId": "rafael_camara",
+        "whatIfPoints": 14,
+        "realPoints": 0,
+        "pointsGained": 14,
+        "whatIfPosition": 15,
+        "realPosition": 20,
+        "positionsGained": 5
       },
       {
         "driverId": "bottas",
         "whatIfPoints": 10,
         "realPoints": 0,
         "pointsGained": 10,
-        "whatIfPosition": 15,
+        "whatIfPosition": 16,
         "realPosition": 20,
-        "positionsGained": 5
+        "positionsGained": 4
       },
       {
         "driverId": "ryo_hirakawa",
         "whatIfPoints": 10,
         "realPoints": 0,
         "pointsGained": 10,
-        "whatIfPosition": 15,
+        "whatIfPosition": 16,
         "realPosition": 20,
-        "positionsGained": 5
-      },
-      {
-        "driverId": "rafael_camara",
-        "whatIfPoints": 8,
-        "realPoints": 0,
-        "pointsGained": 8,
-        "whatIfPosition": 17,
-        "realPosition": 20,
-        "positionsGained": 3
+        "positionsGained": 4
       }
     ],
     "no_antonelli": [
       {
         "driverId": "hamilton",
-        "whatIfPoints": 331,
-        "realPoints": 275,
-        "pointsGained": 56,
+        "whatIfPoints": 341,
+        "realPoints": 283,
+        "pointsGained": 58,
         "whatIfPosition": 2,
-        "realPosition": 4,
-        "positionsGained": 2
+        "realPosition": 5,
+        "positionsGained": 3
       },
       {
         "driverId": "leclerc",
-        "whatIfPoints": 307,
-        "realPoints": 256,
-        "pointsGained": 51,
+        "whatIfPoints": 315,
+        "realPoints": 262,
+        "pointsGained": 53,
         "whatIfPosition": 5,
         "realPosition": 6,
         "positionsGained": 1
       },
       {
         "driverId": "russell",
-        "whatIfPoints": 325,
-        "realPoints": 282,
-        "pointsGained": 43,
+        "whatIfPoints": 340,
+        "realPoints": 294,
+        "pointsGained": 46,
         "whatIfPosition": 3,
         "realPosition": 3,
         "positionsGained": 0
       },
       {
         "driverId": "piastri",
-        "whatIfPoints": 230,
-        "realPoints": 188,
+        "whatIfPoints": 248,
+        "realPoints": 206,
         "pointsGained": 42,
         "whatIfPosition": 6,
         "realPosition": 7,
@@ -687,17 +687,17 @@
       },
       {
         "driverId": "norris",
-        "whatIfPoints": 308,
-        "realPoints": 274,
-        "pointsGained": 34,
+        "whatIfPoints": 320,
+        "realPoints": 284,
+        "pointsGained": 36,
         "whatIfPosition": 4,
-        "realPosition": 5,
-        "positionsGained": 1
+        "realPosition": 4,
+        "positionsGained": 0
       },
       {
         "driverId": "max_verstappen",
-        "whatIfPoints": 348,
-        "realPoints": 316,
+        "whatIfPoints": 373,
+        "realPoints": 341,
         "pointsGained": 32,
         "whatIfPosition": 1,
         "realPosition": 2,
@@ -714,18 +714,18 @@
       },
       {
         "driverId": "hadjar",
-        "whatIfPoints": 146,
-        "realPoints": 124,
-        "pointsGained": 22,
+        "whatIfPoints": 152,
+        "realPoints": 128,
+        "pointsGained": 24,
         "whatIfPosition": 7,
         "realPosition": 8,
         "positionsGained": 1
       },
       {
         "driverId": "gasly",
-        "whatIfPoints": 74,
-        "realPoints": 53,
-        "pointsGained": 21,
+        "whatIfPoints": 78,
+        "realPoints": 55,
+        "pointsGained": 23,
         "whatIfPosition": 9,
         "realPosition": 10,
         "positionsGained": 1
@@ -741,12 +741,12 @@
       },
       {
         "driverId": "colapinto",
-        "whatIfPoints": 54,
+        "whatIfPoints": 55,
         "realPoints": 39,
-        "pointsGained": 15,
-        "whatIfPosition": 11,
+        "pointsGained": 16,
+        "whatIfPosition": 10,
         "realPosition": 11,
-        "positionsGained": 0
+        "positionsGained": 1
       },
       {
         "driverId": "hulkenberg",
@@ -759,9 +759,9 @@
       },
       {
         "driverId": "bearman",
-        "whatIfPoints": 34,
-        "realPoints": 23,
-        "pointsGained": 11,
+        "whatIfPoints": 36,
+        "realPoints": 24,
+        "pointsGained": 12,
         "whatIfPosition": 12,
         "realPosition": 13,
         "positionsGained": 1
@@ -15986,6 +15986,645 @@
           {
             "driverId": "bearman",
             "points": 34,
+            "position": 12
+          },
+          {
+            "driverId": "hulkenberg",
+            "points": 29,
+            "position": 13
+          },
+          {
+            "driverId": "bortoleto",
+            "points": 22,
+            "position": 14
+          },
+          {
+            "driverId": "sainz",
+            "points": 20,
+            "position": 15
+          },
+          {
+            "driverId": "ocon",
+            "points": 14,
+            "position": 16
+          },
+          {
+            "driverId": "alonso",
+            "points": 12,
+            "position": 17
+          },
+          {
+            "driverId": "albon",
+            "points": 8,
+            "position": 18
+          },
+          {
+            "driverId": "tsunoda",
+            "points": 3,
+            "position": 19
+          }
+        ],
+        "whatIfLeader": "max_verstappen",
+        "whatIfLeaderChanged": false,
+        "prevWhatIfLeader": "max_verstappen"
+      }
+    },
+    {
+      "round": 23,
+      "name": "Abu Dhabi Grand Prix",
+      "country": "UAE",
+      "locality": "Abu Dhabi",
+      "circuit": "Yas Marina Circuit",
+      "date": "2026-12-06",
+      "time": "13:00:00Z",
+      "qualifyingIso": "2026-12-05T14:00:00Z",
+      "hasSprint": false,
+      "realRace": [
+        {
+          "driverId": "max_verstappen",
+          "position": 1,
+          "points": 25
+        },
+        {
+          "driverId": "piastri",
+          "position": 2,
+          "points": 18
+        },
+        {
+          "driverId": "antonelli",
+          "position": 3,
+          "points": 15
+        },
+        {
+          "driverId": "russell",
+          "position": 4,
+          "points": 12
+        },
+        {
+          "driverId": "norris",
+          "position": 5,
+          "points": 10
+        },
+        {
+          "driverId": "hamilton",
+          "position": 6,
+          "points": 8
+        },
+        {
+          "driverId": "leclerc",
+          "position": 7,
+          "points": 6
+        },
+        {
+          "driverId": "hadjar",
+          "position": 8,
+          "points": 4
+        },
+        {
+          "driverId": "gasly",
+          "position": 9,
+          "points": 2
+        },
+        {
+          "driverId": "bearman",
+          "position": 10,
+          "points": 1
+        },
+        {
+          "driverId": "colapinto",
+          "position": 11,
+          "points": 0
+        },
+        {
+          "driverId": "hulkenberg",
+          "position": 12,
+          "points": 0
+        },
+        {
+          "driverId": "lawson",
+          "position": 13,
+          "points": 0
+        },
+        {
+          "driverId": "sainz",
+          "position": 14,
+          "points": 0
+        },
+        {
+          "driverId": "rafael_camara",
+          "position": 15,
+          "points": 0
+        },
+        {
+          "driverId": "alonso",
+          "position": 16,
+          "points": 0
+        },
+        {
+          "driverId": "albon",
+          "position": 17,
+          "points": 0
+        },
+        {
+          "driverId": "stroll",
+          "position": 18,
+          "points": 0
+        },
+        {
+          "driverId": "perez",
+          "position": 19,
+          "points": 0
+        },
+        {
+          "driverId": "bortoleto",
+          "position": 20,
+          "points": 0
+        },
+        {
+          "driverId": "bottas",
+          "position": 21,
+          "points": 0
+        },
+        {
+          "driverId": "arvid_lindblad",
+          "position": 22,
+          "points": 0
+        }
+      ],
+      "realSprint": [],
+      "realStandings": [
+        {
+          "driverId": "antonelli",
+          "points": 442,
+          "position": 1
+        },
+        {
+          "driverId": "max_verstappen",
+          "points": 341,
+          "position": 2
+        },
+        {
+          "driverId": "russell",
+          "points": 294,
+          "position": 3
+        },
+        {
+          "driverId": "norris",
+          "points": 284,
+          "position": 4
+        },
+        {
+          "driverId": "hamilton",
+          "points": 283,
+          "position": 5
+        },
+        {
+          "driverId": "leclerc",
+          "points": 262,
+          "position": 6
+        },
+        {
+          "driverId": "piastri",
+          "points": 206,
+          "position": 7
+        },
+        {
+          "driverId": "hadjar",
+          "points": 128,
+          "position": 8
+        },
+        {
+          "driverId": "lawson",
+          "points": 87,
+          "position": 9
+        },
+        {
+          "driverId": "gasly",
+          "points": 55,
+          "position": 10
+        },
+        {
+          "driverId": "colapinto",
+          "points": 39,
+          "position": 11
+        },
+        {
+          "driverId": "arvid_lindblad",
+          "points": 38,
+          "position": 12
+        },
+        {
+          "driverId": "bearman",
+          "points": 24,
+          "position": 13
+        },
+        {
+          "driverId": "hulkenberg",
+          "points": 14,
+          "position": 14
+        },
+        {
+          "driverId": "bortoleto",
+          "points": 11,
+          "position": 15
+        },
+        {
+          "driverId": "sainz",
+          "points": 11,
+          "position": 15
+        },
+        {
+          "driverId": "alonso",
+          "points": 7,
+          "position": 17
+        },
+        {
+          "driverId": "ocon",
+          "points": 7,
+          "position": 17
+        },
+        {
+          "driverId": "albon",
+          "points": 5,
+          "position": 19
+        },
+        {
+          "driverId": "tsunoda",
+          "points": 1,
+          "position": 20
+        }
+      ],
+      "realLeader": "antonelli",
+      "f1_5": {
+        "whatIfRace": [
+          {
+            "driverId": "gasly",
+            "position": 1,
+            "points": 25
+          },
+          {
+            "driverId": "bearman",
+            "position": 2,
+            "points": 18
+          },
+          {
+            "driverId": "colapinto",
+            "position": 3,
+            "points": 15
+          },
+          {
+            "driverId": "hulkenberg",
+            "position": 4,
+            "points": 12
+          },
+          {
+            "driverId": "lawson",
+            "position": 5,
+            "points": 10
+          },
+          {
+            "driverId": "sainz",
+            "position": 6,
+            "points": 8
+          },
+          {
+            "driverId": "rafael_camara",
+            "position": 7,
+            "points": 6
+          },
+          {
+            "driverId": "alonso",
+            "position": 8,
+            "points": 4
+          },
+          {
+            "driverId": "albon",
+            "position": 9,
+            "points": 2
+          },
+          {
+            "driverId": "stroll",
+            "position": 10,
+            "points": 1
+          },
+          {
+            "driverId": "perez",
+            "position": 11,
+            "points": 0
+          },
+          {
+            "driverId": "bortoleto",
+            "position": 12,
+            "points": 0
+          },
+          {
+            "driverId": "bottas",
+            "position": 13,
+            "points": 0
+          },
+          {
+            "driverId": "arvid_lindblad",
+            "position": 14,
+            "points": 0
+          }
+        ],
+        "whatIfSprint": [],
+        "whatIfStandings": [
+          {
+            "driverId": "lawson",
+            "points": 443,
+            "position": 1
+          },
+          {
+            "driverId": "gasly",
+            "points": 345,
+            "position": 2
+          },
+          {
+            "driverId": "arvid_lindblad",
+            "points": 277,
+            "position": 3
+          },
+          {
+            "driverId": "colapinto",
+            "points": 268,
+            "position": 4
+          },
+          {
+            "driverId": "hulkenberg",
+            "points": 230,
+            "position": 5
+          },
+          {
+            "driverId": "bortoleto",
+            "points": 222,
+            "position": 6
+          },
+          {
+            "driverId": "bearman",
+            "points": 198,
+            "position": 7
+          },
+          {
+            "driverId": "ocon",
+            "points": 141,
+            "position": 8
+          },
+          {
+            "driverId": "sainz",
+            "points": 141,
+            "position": 8
+          },
+          {
+            "driverId": "alonso",
+            "points": 82,
+            "position": 10
+          },
+          {
+            "driverId": "albon",
+            "points": 67,
+            "position": 11
+          },
+          {
+            "driverId": "perez",
+            "points": 32,
+            "position": 12
+          },
+          {
+            "driverId": "stroll",
+            "points": 30,
+            "position": 13
+          },
+          {
+            "driverId": "tsunoda",
+            "points": 29,
+            "position": 14
+          },
+          {
+            "driverId": "rafael_camara",
+            "points": 14,
+            "position": 15
+          },
+          {
+            "driverId": "bottas",
+            "points": 10,
+            "position": 16
+          },
+          {
+            "driverId": "ryo_hirakawa",
+            "points": 10,
+            "position": 16
+          }
+        ],
+        "constructorStandings": [
+          {
+            "constructorId": "rb",
+            "points": 749,
+            "position": 1
+          },
+          {
+            "constructorId": "alpine",
+            "points": 613,
+            "position": 2
+          },
+          {
+            "constructorId": "audi",
+            "points": 452,
+            "position": 3
+          },
+          {
+            "constructorId": "haas",
+            "points": 363,
+            "position": 4
+          },
+          {
+            "constructorId": "williams",
+            "points": 208,
+            "position": 5
+          },
+          {
+            "constructorId": "aston_martin",
+            "points": 112,
+            "position": 6
+          },
+          {
+            "constructorId": "cadillac",
+            "points": 42,
+            "position": 7
+          }
+        ],
+        "whatIfLeader": "lawson",
+        "whatIfLeaderChanged": false,
+        "prevWhatIfLeader": "lawson"
+      },
+      "no_antonelli": {
+        "whatIfRace": [
+          {
+            "driverId": "max_verstappen",
+            "position": 1,
+            "points": 25
+          },
+          {
+            "driverId": "piastri",
+            "position": 2,
+            "points": 18
+          },
+          {
+            "driverId": "russell",
+            "position": 3,
+            "points": 15
+          },
+          {
+            "driverId": "norris",
+            "position": 4,
+            "points": 12
+          },
+          {
+            "driverId": "hamilton",
+            "position": 5,
+            "points": 10
+          },
+          {
+            "driverId": "leclerc",
+            "position": 6,
+            "points": 8
+          },
+          {
+            "driverId": "hadjar",
+            "position": 7,
+            "points": 6
+          },
+          {
+            "driverId": "gasly",
+            "position": 8,
+            "points": 4
+          },
+          {
+            "driverId": "bearman",
+            "position": 9,
+            "points": 2
+          },
+          {
+            "driverId": "colapinto",
+            "position": 10,
+            "points": 1
+          },
+          {
+            "driverId": "hulkenberg",
+            "position": 11,
+            "points": 0
+          },
+          {
+            "driverId": "lawson",
+            "position": 12,
+            "points": 0
+          },
+          {
+            "driverId": "sainz",
+            "position": 13,
+            "points": 0
+          },
+          {
+            "driverId": "rafael_camara",
+            "position": 14,
+            "points": 0
+          },
+          {
+            "driverId": "alonso",
+            "position": 15,
+            "points": 0
+          },
+          {
+            "driverId": "albon",
+            "position": 16,
+            "points": 0
+          },
+          {
+            "driverId": "stroll",
+            "position": 17,
+            "points": 0
+          },
+          {
+            "driverId": "perez",
+            "position": 18,
+            "points": 0
+          },
+          {
+            "driverId": "bortoleto",
+            "position": 19,
+            "points": 0
+          },
+          {
+            "driverId": "bottas",
+            "position": 20,
+            "points": 0
+          },
+          {
+            "driverId": "arvid_lindblad",
+            "position": 21,
+            "points": 0
+          }
+        ],
+        "whatIfSprint": [],
+        "whatIfStandings": [
+          {
+            "driverId": "max_verstappen",
+            "points": 373,
+            "position": 1
+          },
+          {
+            "driverId": "hamilton",
+            "points": 341,
+            "position": 2
+          },
+          {
+            "driverId": "russell",
+            "points": 340,
+            "position": 3
+          },
+          {
+            "driverId": "norris",
+            "points": 320,
+            "position": 4
+          },
+          {
+            "driverId": "leclerc",
+            "points": 315,
+            "position": 5
+          },
+          {
+            "driverId": "piastri",
+            "points": 248,
+            "position": 6
+          },
+          {
+            "driverId": "hadjar",
+            "points": 152,
+            "position": 7
+          },
+          {
+            "driverId": "lawson",
+            "points": 118,
+            "position": 8
+          },
+          {
+            "driverId": "gasly",
+            "points": 78,
+            "position": 9
+          },
+          {
+            "driverId": "arvid_lindblad",
+            "points": 55,
+            "position": 10
+          },
+          {
+            "driverId": "colapinto",
+            "points": 55,
+            "position": 10
+          },
+          {
+            "driverId": "bearman",
+            "points": 36,
             "position": 12
           },
           {
